@@ -1,7 +1,7 @@
 {
   "name": "@tradejs/strategy-grid",
   "version": "3.0.5",
-  "description": "Trend-aware adaptive grid strategy with EMA and ATR regimes, pullback or breakout-retest entries, and bounded scaling for TradeJS.",
+  "description": "Grid builds a position in steps in the direction of an existing trend.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
   "engines": {

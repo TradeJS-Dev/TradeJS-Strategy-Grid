@@ -1,6 +1,10 @@
 # @tradejs/strategy-grid
 
-TradeJS strategy plugin providing `Grid`.
+Grid builds a position in steps in the direction of an existing trend. It
+looks for an initial pullback or retest, then adds to the position within a
+shared risk limit.
+
+[See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/grid).
 
 ## Strategy overview
 
