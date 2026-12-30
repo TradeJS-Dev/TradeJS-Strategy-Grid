@@ -6,6 +6,14 @@ shared risk limit.
 
 [See examples and configuration in the TradeJS Marketplace](https://tradejs.dev/marketplace/grid).
 
+> **[Trading risks](https://docs.tradejs.dev/introduction/trading-risks)**
+>
+> Strategy signals and settings do not constitute investment advice.
+> Backtests simulate trades on historical data and cannot guarantee future returns.
+> You can lose your entire trading capital. Leverage magnifies losses.
+> Software errors and connection or exchange failures can disrupt automated orders.
+> You are responsible for your settings, risk limits and trading decisions.
+
 ## Strategy overview
 
 `Grid` is a trend-aware adaptive grid, not a fixed ladder around an arbitrary
